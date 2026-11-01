@@ -28,7 +28,7 @@ PACKAGES = ("openai", "dotenv", "fastapi", "uvicorn", "pydantic",
 OPTIONAL_PACKAGES = ("rank_bm25", "jsonschema")
 SETTINGS = ("LLM_BASE_URL", "LLM_API_KEY", "LLM_MODEL")
 OPTIONAL_SETTINGS = ("EMBEDDING_MODEL", "SEARCH_TOP_K", "SIMILARITY_THRESHOLD",
-                     "RAG_CONTEXT_CHUNKS", "RAG_CONTEXT_BUDGET")
+                     "RAG_CONTEXT_CHUNKS", "RAG_CONTEXT_BUDGET", "MAX_CHUNKS_PER_DOC")
 DEFAULT_MODEL = "intfloat/multilingual-e5-small"
 DOCS_DIR = Path(__file__).parent / "docs"
 MIN_DOCS = 10

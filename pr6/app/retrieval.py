@@ -8,8 +8,8 @@
 """
 
 import os
-import re
 from dataclasses import dataclass
+from math import ceil
 
 from dotenv import load_dotenv
 
@@ -41,10 +41,14 @@ class Source:
     score: float
 
 
+class ContextBudgetError(ValueError):
+    """Жоден знайдений фрагмент не вміщується в налаштований бюджет."""
+
+
 def estimate_tokens(text: str) -> int:
     """Приблизна оцінка кількості токенів для тексту (українська/англійська мови)."""
-    # Для кирилиці зазвичай 1 токен відповідає приблизно 2.5-3.5 символам
-    return max(1, int(len(text) / 3.2))
+    # Для кирилиці зазвичай 1 токен відповідає приблизно 2.5-3.5 символам.
+    return max(1, ceil(len(text) / 3.2))
 
 
 def retrieve(
@@ -136,12 +140,14 @@ def build_context(hits: list[Hit], budget: int = CONTEXT_BUDGET) -> tuple[str, l
     """
     if not hits:
         return "", []
+    if budget <= 0:
+        raise ContextBudgetError("Бюджет контексту має бути більшим за нуль.")
 
     sources: list[Source] = []
     context_blocks: list[str] = []
     used_tokens = 0
 
-    for i, hit in enumerate(hits, start=1):
+    for hit in hits:
         meta = hit.chunk.metadata or {}
         title = meta.get("title") or hit.chunk.source
         heading = meta.get("heading", "")
@@ -154,16 +160,22 @@ def build_context(hits: list[Hit], budget: int = CONTEXT_BUDGET) -> tuple[str, l
         if updated:
             header_line += f" ({updated})"
 
-        block = f"[{i}] {header_line}:\n«{hit.chunk.text.strip()}»"
+        ref = len(sources) + 1
+        block = f"[{ref}] {header_line}:\n«{hit.chunk.text.strip()}»"
         block_tokens = estimate_tokens(block)
 
-        # Перевірка бюджету: якщо блок не вміщується, не додаємо його
-        if used_tokens + block_tokens > budget and sources:
-            break
+        if used_tokens + block_tokens > budget:
+            continue
 
         used_tokens += block_tokens
-        sources.append(Source(ref=i, chunk=hit.chunk, score=hit.score))
+        sources.append(Source(ref=ref, chunk=hit.chunk, score=hit.score))
         context_blocks.append(block)
+
+    if not sources:
+        raise ContextBudgetError(
+            "Жоден знайдений фрагмент не вміщується в бюджет контексту. "
+            "Збільште RAG_CONTEXT_BUDGET."
+        )
 
     full_context = "\n\n".join(context_blocks)
     return full_context, sources

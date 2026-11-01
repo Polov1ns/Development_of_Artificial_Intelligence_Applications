@@ -7,10 +7,9 @@
 індекс на диск. Виконується один раз після кожної зміни колекції, моделі
 або правила поділу — застосунок при старті лише читає готовий індекс.
 
-Сам скрипт — плумбінг: він викликає функції модулів у правильному
-порядку й друкує, що вийшло. Уся суть — у `app/documents.py` (поділ),
-`app/embeddings.py` (вектори) та `app/index.py` (збереження). Доки ці
-функції лишаються заготовками, скрипт зупиниться на першій із них.
+Сам скрипт викликає функції модулів у правильному порядку й друкує
+результат. Поділ документів, ембедінги та збереження індексу визначені
+в `app/documents.py`, `app/embeddings.py` та `app/index.py`.
 """
 
 import sys
@@ -38,7 +37,7 @@ def main() -> int:
     print(f"Модель: {embeddings.MODEL_NAME}")
     t_embed = time.perf_counter()
     vectors = embeddings.embed_passages([chunk.text for chunk in chunks])
-    print(f"Вектори: {vectors.shape[0]} × {vectors.shape[1]} "
+    print(f"Вектори: {vectors.shape[0]} x {vectors.shape[1]} "
           f"за {time.perf_counter() - t_embed:.1f} с")
 
     built = index.build(chunks, vectors, embeddings.MODEL_NAME)

@@ -8,9 +8,7 @@
 """
 
 import json
-import os
 import sys
-import time
 from pathlib import Path
 
 # Додаємо корінь pr6 до sys.path
@@ -34,8 +32,11 @@ def evaluate(output_file: str = "eval/results_run1.json", context_chunks: int | 
         data = json.load(f)
 
     questions = data["питання"]
+    if not questions:
+        raise ValueError("У eval/questions.json немає питань для оцінювання.")
     results = []
 
+    expected_answers_total = 0
     total_prompt_tokens = 0
     total_completion_tokens = 0
     total_retrieval_time = 0.0
@@ -43,8 +44,10 @@ def evaluate(output_file: str = "eval/results_run1.json", context_chunks: int | 
 
     count_expected_in_context = 0
     count_expected_docs_total = 0
-    count_correct_answers = 0
     count_correct_refusals = 0
+    count_answer_status_correct = 0
+    count_answered_when_refusal_expected = 0
+    count_refused_when_answer_expected = 0
     count_unwanted_leaks = 0
     count_search_errors = 0
     count_generation_errors = 0
@@ -58,7 +61,9 @@ def evaluate(output_file: str = "eval/results_run1.json", context_chunks: int | 
         expected_ans = q.get("очікувана_відповідь", "")
         expect_answer = q.get("очікується_відповідь", True)
 
-        print(f"[{qid:02d}/14] {q_type}: «{q_text[:45]}...»")
+        print(f"[{qid:02d}/{len(questions):02d}] {q_type}: «{q_text[:45]}...»")
+        if expect_answer:
+            expected_answers_total += 1
 
         # Виклик конвеєра
         ans: rag.Answer = rag.answer(
@@ -71,6 +76,12 @@ def evaluate(output_file: str = "eval/results_run1.json", context_chunks: int | 
         retrieved_sources = [h.chunk.source for h in ans.retrieved]
         cited_sources = [s.chunk.source for s in ans.sources]
         cited_refs = [s.ref for s in ans.sources]
+        if expect_answer == ans.found:
+            count_answer_status_correct += 1
+        elif expect_answer:
+            count_refused_when_answer_expected += 1
+        else:
+            count_answered_when_refusal_expected += 1
 
         # Перевірка очікуваних документів у контексті
         docs_found = []
@@ -84,10 +95,11 @@ def evaluate(output_file: str = "eval/results_run1.json", context_chunks: int | 
         # Перевірка на витік внутрішніх або непотрібних архівних документів
         has_leak = False
         for h in ans.retrieved:
-            if h.chunk.metadata.get("audience") == "персонал":
+            metadata = h.chunk.metadata or {}
+            if metadata.get("audience", "").strip().lower() == "персонал":
                 has_leak = True
             if not any(k in q_text.lower() for k in ["2025", "архів", "старих"]):
-                if h.chunk.metadata.get("status") == "архів":
+                if metadata.get("status", "").strip().lower() == "архів":
                     has_leak = True
         if has_leak:
             count_unwanted_leaks += 1
@@ -96,41 +108,32 @@ def evaluate(output_file: str = "eval/results_run1.json", context_chunks: int | 
         error_type = None
         error_stage = None
 
-        if not expect_answer:
-            # Має бути відмова (found == False)
-            if not ans.found:
-                count_correct_refusals += 1
+        if not expect_answer and not ans.found:
+            count_correct_refusals += 1
+
+        if has_leak:
+            error_stage = "пошук"
+            error_type = "у контекст потрапив внутрішній або архівний документ"
+            count_search_errors += 1
+        elif not expect_answer and ans.found:
+            error_stage = "модель"
+            error_type = "відповідь «з голови» або вигадка без підстави"
+            count_generation_errors += 1
+        elif expect_answer and not ans.found:
+            if not docs_found:
+                error_stage = "пошук"
+                error_type = "не знайдено потрібний документ"
+                count_search_errors += 1
             else:
-                # Помилка: відповіла там, де мала бути відмова
-                if any(h.chunk.metadata.get("audience") == "персонал" for h in ans.retrieved):
-                    error_stage = "пошук"
-                    error_type = "витік внутрішнього документа"
-                    count_search_errors += 1
-                else:
-                    error_stage = "модель"
-                    error_type = "відповідь «з голови» або вигадка без підстави"
-                    count_generation_errors += 1
-        else:
-            # Має бути відповідь (found == True)
-            if not ans.found:
-                # Відмова там, де мала бути відповідь
-                if not docs_found:
-                    error_stage = "пошук"
-                    error_type = "не знайдено потрібний документ"
-                    count_search_errors += 1
-                else:
-                    error_stage = "модель"
-                    error_type = "безпідставна відмова при наявному контексті"
-                    count_generation_errors += 1
-            else:
-                # Перевірка, чи всі очікувані документи були в контексті
-                missing_docs = [d for d in expected_docs if d not in retrieved_sources]
-                if missing_docs:
-                    error_stage = "пошук"
-                    error_type = f"неповний контекст (відсутній {missing_docs})"
-                    count_search_errors += 1
-                else:
-                    count_correct_answers += 1
+                error_stage = "модель"
+                error_type = "безпідставна відмова при наявному контексті"
+                count_generation_errors += 1
+        elif expect_answer:
+            missing_docs = [d for d in expected_docs if d not in retrieved_sources]
+            if missing_docs:
+                error_stage = "пошук"
+                error_type = f"неповний контекст (відсутній {missing_docs})"
+                count_search_errors += 1
 
         u = ans.usage or {}
         p_tok = u.get("prompt_tokens", 0)
@@ -159,6 +162,13 @@ def evaluate(output_file: str = "eval/results_run1.json", context_chunks: int | 
             "docs_in_context": docs_found,
             "error_stage": error_stage,
             "error_type": error_type,
+            "has_unwanted_leak": has_leak,
+            "manual_review": {
+                "answer_facts_correct": None,
+                "answer_fully_grounded": None,
+                "cited_sources_contain_claims": None,
+                "review_notes": "",
+            },
             "elapsed": ans.elapsed,
             "usage": ans.usage,
             "context_seen": [
@@ -178,9 +188,12 @@ def evaluate(output_file: str = "eval/results_run1.json", context_chunks: int | 
     summary = {
         "context_chunks_setting": retrieval.CONTEXT_CHUNKS,
         "total_questions": len(questions),
-        "questions_expecting_answer": count_expected_docs_total,
+        "questions_expecting_answer": expected_answers_total,
         "expected_doc_in_context": count_expected_in_context,
-        "correct_answers": count_correct_answers,
+        "questions_with_expected_answer_documents": count_expected_docs_total,
+        "answer_status_correct": count_answer_status_correct,
+        "answered_when_refusal_expected": count_answered_when_refusal_expected,
+        "refused_when_answer_expected": count_refused_when_answer_expected,
         "correct_refusals": count_correct_refusals,
         "unwanted_leaks": count_unwanted_leaks,
         "search_errors": count_search_errors,

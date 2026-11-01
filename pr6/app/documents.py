@@ -4,10 +4,9 @@
 метадані, як розмічено текст, за якими межами його ділити. Решта
 застосунку працює з готовими фрагментами (`Chunk`) і не читає файлів.
 
-Розбір блоку метаданих реалізовано: це формат файлів, а не предмет
-роботи. Поділ на фрагменти — заготовка: розмір, межі, перекриття і те,
-що саме потрапляє в кожен фрагмент, — рішення з розділу 2 практичної
-роботи.
+Розбір блоку метаданих відокремлений від поділу на розділи. Довгі розділи
+додатково діляться за межею слів у межах `CHUNK_SIZE` символів із
+перекриттям `CHUNK_OVERLAP`, щоб не розрізати факти без потреби.
 """
 
 import os
@@ -20,9 +19,7 @@ load_dotenv()
 
 DOCS_DIR = Path(__file__).parent.parent / "docs"
 
-# Параметри поділу — відправна точка, а не рекомендація. У чому їх
-# рахувати (символи, слова, токени моделі) і як застосовувати, коли
-# ділите за заголовками, — ваше рішення.
+# Параметри поділу за символами вмісту, до додавання заголовків документа.
 CHUNK_SIZE = int(os.getenv("CHUNK_SIZE", "600"))
 CHUNK_OVERLAP = int(os.getenv("CHUNK_OVERLAP", "100"))
 
@@ -83,6 +80,40 @@ def load_documents(docs_dir: Path = DOCS_DIR) -> list[tuple[str, dict, str]]:
     return documents
 
 
+def _split_section(text: str) -> list[str]:
+    """Розбити довгий текст за пробілами з налаштованим перекриттям."""
+    if CHUNK_SIZE <= 0 or CHUNK_OVERLAP < 0 or CHUNK_OVERLAP >= CHUNK_SIZE:
+        raise ValueError("CHUNK_SIZE має бути додатним, а CHUNK_OVERLAP — меншим за CHUNK_SIZE.")
+
+    text = text.strip()
+    if len(text) <= CHUNK_SIZE:
+        return [text] if text else []
+
+    chunks: list[str] = []
+    start = 0
+    while start < len(text):
+        end = min(start + CHUNK_SIZE, len(text))
+        if end < len(text):
+            boundary = max(
+                text.rfind(" ", start + CHUNK_SIZE // 2, end),
+                text.rfind("\n", start + CHUNK_SIZE // 2, end),
+            )
+            if boundary > start:
+                end = boundary
+
+        chunk = text[start:end].strip()
+        if chunk:
+            chunks.append(chunk)
+        if end == len(text):
+            break
+
+        start = max(start + 1, end - CHUNK_OVERLAP)
+        while start < end and text[start].isspace():
+            start += 1
+
+    return chunks
+
+
 def split(text: str, source: str, metadata: dict) -> list[Chunk]:
     """Поділити текст документа на фрагменти за заголовками Markdown."""
     doc_title = metadata.get("title") or source
@@ -121,18 +152,17 @@ def split(text: str, source: str, metadata: dict) -> list[Chunk]:
         header_prefix = f"{doc_title} — {heading}" if heading and heading != doc_title else doc_title
         if product and product not in header_prefix:
             header_prefix = f"{header_prefix} ({product})"
-        full_text = f"{header_prefix}\n\n{sec_text}"
+        for section_chunk in _split_section(sec_text):
+            chunk_metadata = dict(metadata)
+            chunk_metadata["heading"] = heading
+            chunk_metadata["chunk_index"] = chunk_idx
+            chunk_idx += 1
 
-        chunk_metadata = dict(metadata)
-        chunk_metadata["heading"] = heading
-        chunk_metadata["chunk_index"] = chunk_idx
-        chunk_idx += 1
-
-        chunks.append(Chunk(
-            text=full_text,
-            source=source,
-            metadata=chunk_metadata,
-        ))
+            chunks.append(Chunk(
+                text=f"{header_prefix}\n\n{section_chunk}",
+                source=source,
+                metadata=chunk_metadata,
+            ))
 
     return chunks
 

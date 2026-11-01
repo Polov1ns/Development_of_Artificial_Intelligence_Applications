@@ -11,9 +11,9 @@ from pathlib import Path
 
 from fastapi import FastAPI, HTTPException, status
 from fastapi.responses import HTMLResponse
-from pydantic import BaseModel
+from pydantic import BaseModel, Field
 
-from . import index, keyword, rag
+from . import index, keyword, rag, retrieval
 from .llm import LLMError
 
 app = FastAPI(title="Помічник за базою знань — ПР6")
@@ -25,7 +25,7 @@ class AskRequest(BaseModel):
     """Те, що надсилає сторінка."""
 
     question: str
-    filters: dict = {}
+    filters: dict = Field(default_factory=dict)
 
 
 def hit_to_dict(hit: index.Hit) -> dict:
@@ -118,11 +118,15 @@ def api_ask(payload: AskRequest) -> dict:
             app.state.keyword_index,
             filters=payload.filters or None,
         )
+    except retrieval.ContextBudgetError as exc:
+        raise HTTPException(
+            status_code=status.HTTP_500_INTERNAL_SERVER_ERROR,
+            detail=f"Помилка налаштування контексту: {exc}",
+        ) from exc
     except ValueError as exc:
-        # Невідомий фільтр або некоректні параметри пошуку
         raise HTTPException(
             status_code=status.HTTP_400_BAD_REQUEST,
-            detail=f"Помилка у параметрах фільтрації: {exc}",
+            detail=f"Некоректний запит або фільтри: {exc}",
         ) from exc
     except LLMError as exc:
         err_msg = str(exc)

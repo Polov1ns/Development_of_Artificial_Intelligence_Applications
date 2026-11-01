@@ -23,7 +23,7 @@ load_dotenv()
 
 BASE_URL = os.getenv("LLM_BASE_URL", "https://generativelanguage.googleapis.com/v1beta/openai/")
 API_KEY = os.getenv("LLM_API_KEY", "")
-MODEL = os.getenv("LLM_MODEL", "gemini-3.5-flash-lite")
+MODEL = os.getenv("LLM_MODEL", "gemini-3.8-flash")
 
 TEMPERATURE = float(os.getenv("LLM_TEMPERATURE", "0.1"))
 MAX_TOKENS = int(os.getenv("LLM_MAX_TOKENS", "700"))
