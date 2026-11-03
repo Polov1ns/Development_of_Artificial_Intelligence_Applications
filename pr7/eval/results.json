@@ -1,0 +1,3457 @@
+{
+  "baseline": {
+    "image_max_side": 1600,
+    "samples": {
+      "clean/nakladna-09.png": {
+        "variant": "clean",
+        "expected_checks": [
+          "document_type"
+        ],
+        "actual_checks": [],
+        "missing_expected_checks": [
+          "document_type"
+        ],
+        "additional_checks": [],
+        "decision_expected": "reject",
+        "decision_actual": "auto",
+        "decision_matches": false,
+        "comparisons": {
+          "document_type": {
+            "expected": "видаткова накладна",
+            "actual": "рахунок",
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "number": {
+            "expected": "ВН-1184",
+            "actual": "ВН-1184",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "date": {
+            "expected": "2026-09-12",
+            "actual": "2026-09-12",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "valid_until": {
+            "expected": null,
+            "actual": null,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "supplier.name": {
+            "expected": "ТОВ «Альтаїр Нетворкс»",
+            "actual": "ТОВ «Альтаїр Нетворкс»",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "supplier.code": {
+            "expected": "42506386",
+            "actual": "42506386",
+            "label": "correct",
+            "caught": null,
+            "critical": true
+          },
+          "supplier.iban": {
+            "expected": "UA853253650000026001050318872",
+            "actual": "UA85 3253 6500 0002 6001 0503 1887 2",
+            "label": "correct",
+            "caught": null,
+            "critical": true
+          },
+          "buyer.name": {
+            "expected": "ТОВ «Сузірʼя Рітейл»",
+            "actual": "ТОВ «Сузір'я Рітейл»",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "buyer.code": {
+            "expected": "44172914",
+            "actual": "44172914",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.0.name": {
+            "expected": "Роутер Альтаїр AX3, Wi-Fi 6",
+            "actual": "Роутер Альтаїр АХЗ, Wi-Fi 6",
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "items.0.unit": {
+            "expected": "шт",
+            "actual": "шт",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.0.quantity": {
+            "expected": 12,
+            "actual": 12,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.0.price": {
+            "expected": "2450.00",
+            "actual": 2450.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.0.amount": {
+            "expected": "29400.00",
+            "actual": 29400.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.1.name": {
+            "expected": "Роутер Альтаїр AX3 Pro, Wi-Fi 6E",
+            "actual": "Роутер Альтаїр АХЗ Pro, Wi-Fi 6E",
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "items.1.unit": {
+            "expected": "шт",
+            "actual": "шт",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.1.quantity": {
+            "expected": 6,
+            "actual": 6,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.1.price": {
+            "expected": "3790.00",
+            "actual": 3790.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.1.amount": {
+            "expected": "22740.00",
+            "actual": 22740.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.2.name": {
+            "expected": "Mesh-модуль Альтаїр M2",
+            "actual": "Mesh-модуль Альтаїр М2",
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "items.2.unit": {
+            "expected": "шт",
+            "actual": "шт",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.2.quantity": {
+            "expected": 8,
+            "actual": 8,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.2.price": {
+            "expected": "1980.00",
+            "actual": 1980.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.2.amount": {
+            "expected": "15840.00",
+            "actual": 15840.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "total_without_vat": {
+            "expected": "67980.00",
+            "actual": 67980.0,
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "vat": {
+            "expected": "13596.00",
+            "actual": 13596.0,
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "total": {
+            "expected": "81576.00",
+            "actual": 81576.0,
+            "label": "error",
+            "caught": false,
+            "critical": true
+          }
+        },
+        "document": {
+          "document_type": "рахунок",
+          "number": "ВН-1184",
+          "date": "2026-09-12",
+          "valid_until": null,
+          "supplier": {
+            "name": "ТОВ «Альтаїр Нетворкс»",
+            "code": "42506386",
+            "iban": "UA85 3253 6500 0002 6001 0503 1887 2"
+          },
+          "buyer": {
+            "name": "ТОВ «Сузір'я Рітейл»",
+            "code": "44172914"
+          },
+          "items": [
+            {
+              "name": "Роутер Альтаїр АХЗ, Wi-Fi 6",
+              "unit": "шт",
+              "quantity": 12,
+              "price": 2450.0,
+              "amount": 29400.0
+            },
+            {
+              "name": "Роутер Альтаїр АХЗ Pro, Wi-Fi 6E",
+              "unit": "шт",
+              "quantity": 6,
+              "price": 3790.0,
+              "amount": 22740.0
+            },
+            {
+              "name": "Mesh-модуль Альтаїр М2",
+              "unit": "шт",
+              "quantity": 8,
+              "price": 1980.0,
+              "amount": 15840.0
+            }
+          ],
+          "total_without_vat": 67980.0,
+          "vat": 13596.0,
+          "total": 81576.0
+        },
+        "issues": [],
+        "image": {
+          "original": {
+            "width": 1240,
+            "height": 1754,
+            "bytes": 169913
+          },
+          "sent": {
+            "width": 1131,
+            "height": 1600,
+            "bytes": 171758
+          }
+        },
+        "model": "gemini-2.5-flash",
+        "elapsed": {
+          "prepare": 0.08398620004300028,
+          "extraction": 6.685736300074495,
+          "checks": 0.0008566000033169985
+        },
+        "usage": {
+          "prompt_tokens": 888,
+          "completion_tokens": 455,
+          "total_tokens": 2165
+        },
+        "raw_response": "{\n  \"document_type\": \"рахунок\",\n  \"number\": \"ВН-1184\",\n  \"date\": \"2026-09-12\",\n  \"valid_until\": null,\n  \"supplier\": {\n    \"name\": \"ТОВ «Альтаїр Нетворкс»\",\n    \"code\": \"42506386\",\n    \"iban\": \"UA85 3253 6500 0002 6001 0503 1887 2\"\n  },\n  \"buyer\": {\n    \"name\": \"ТОВ «Сузір'я Рітейл»\",\n    \"code\": \"44172914\"\n  },\n  \"items\": [\n    {\n      \"name\": \"Роутер Альтаїр АХЗ, Wi-Fi 6\",\n      \"unit\": \"шт\",\n      \"quantity\": 12,\n      \"price\": 2450.00,\n      \"amount\": 29400.00\n    },\n    {\n      \"name\": \"Роутер Альтаїр АХЗ Pro, Wi-Fi 6E\",\n      \"unit\": \"шт\",\n      \"quantity\": 6,\n      \"price\": 3790.00,\n      \"amount\": 22740.00\n    },\n    {\n      \"name\": \"Mesh-модуль Альтаїр М2\",\n      \"unit\": \"шт\",\n      \"quantity\": 8,\n      \"price\": 1980.00,\n      \"amount\": 15840.00\n    }\n  ],\n  \"total_without_vat\": 67980.00,\n  \"vat\": 13596.00,\n  \"total\": 81576.00\n}"
+      },
+      "clean/rahunok-01.png": {
+        "variant": "clean",
+        "expected_checks": [],
+        "actual_checks": [],
+        "missing_expected_checks": [],
+        "additional_checks": [],
+        "decision_expected": "auto",
+        "decision_actual": "auto",
+        "decision_matches": true,
+        "comparisons": {
+          "document_type": {
+            "expected": "рахунок",
+            "actual": "рахунок",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "number": {
+            "expected": "ОА-0917",
+            "actual": "OA-0917",
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "date": {
+            "expected": "2026-09-03",
+            "actual": "2026-09-03",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "valid_until": {
+            "expected": "2026-09-10",
+            "actual": "2026-09-10",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "supplier.name": {
+            "expected": "ТОВ «Оріон Аудіо Дистрибуція»",
+            "actual": "ТОВ «Оріон Аудіо Дистрибуція»",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "supplier.code": {
+            "expected": "38124779",
+            "actual": "38124779",
+            "label": "correct",
+            "caught": null,
+            "critical": true
+          },
+          "supplier.iban": {
+            "expected": "UA663510050000026004017723561",
+            "actual": "UA66 3510 0500 0002 6004 0177 2356 1",
+            "label": "correct",
+            "caught": null,
+            "critical": true
+          },
+          "buyer.name": {
+            "expected": "ТОВ «Сузірʼя Рітейл»",
+            "actual": "ТОВ «Сузір'я Рітейл»",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "buyer.code": {
+            "expected": "44172914",
+            "actual": "44172914",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.0.name": {
+            "expected": "Навушники бездротові Оріон X2, чорні",
+            "actual": "Навушники бездротові Оріон Х2, чорні",
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "items.0.unit": {
+            "expected": "шт",
+            "actual": "ШТ",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.0.quantity": {
+            "expected": 20,
+            "actual": 20,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.0.price": {
+            "expected": "2875.00",
+            "actual": 2875.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.0.amount": {
+            "expected": "57500.00",
+            "actual": 57500.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.1.name": {
+            "expected": "Навушники бездротові Оріон X2, білі",
+            "actual": "Навушники бездротові Оріон Х2, білі",
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "items.1.unit": {
+            "expected": "шт",
+            "actual": "ШТ",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.1.quantity": {
+            "expected": 10,
+            "actual": 10,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.1.price": {
+            "expected": "2875.00",
+            "actual": 2875.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.1.amount": {
+            "expected": "28750.00",
+            "actual": 28750.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.2.name": {
+            "expected": "Чохол-зарядка для Оріон X2",
+            "actual": "Чохол-зарядка для Оріон Х2",
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "items.2.unit": {
+            "expected": "шт",
+            "actual": "ШТ",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.2.quantity": {
+            "expected": 15,
+            "actual": 15,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.2.price": {
+            "expected": "412.50",
+            "actual": 412.5,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.2.amount": {
+            "expected": "6187.50",
+            "actual": 6187.5,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "total_without_vat": {
+            "expected": "92437.50",
+            "actual": 92437.5,
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "vat": {
+            "expected": "18487.50",
+            "actual": 18487.5,
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "total": {
+            "expected": "110925.00",
+            "actual": 110925.0,
+            "label": "error",
+            "caught": false,
+            "critical": true
+          }
+        },
+        "document": {
+          "document_type": "рахунок",
+          "number": "OA-0917",
+          "date": "2026-09-03",
+          "valid_until": "2026-09-10",
+          "supplier": {
+            "name": "ТОВ «Оріон Аудіо Дистрибуція»",
+            "code": "38124779",
+            "iban": "UA66 3510 0500 0002 6004 0177 2356 1"
+          },
+          "buyer": {
+            "name": "ТОВ «Сузір'я Рітейл»",
+            "code": "44172914"
+          },
+          "items": [
+            {
+              "name": "Навушники бездротові Оріон Х2, чорні",
+              "unit": "ШТ",
+              "quantity": 20,
+              "price": 2875.0,
+              "amount": 57500.0
+            },
+            {
+              "name": "Навушники бездротові Оріон Х2, білі",
+              "unit": "ШТ",
+              "quantity": 10,
+              "price": 2875.0,
+              "amount": 28750.0
+            },
+            {
+              "name": "Чохол-зарядка для Оріон Х2",
+              "unit": "ШТ",
+              "quantity": 15,
+              "price": 412.5,
+              "amount": 6187.5
+            }
+          ],
+          "total_without_vat": 92437.5,
+          "vat": 18487.5,
+          "total": 110925.0
+        },
+        "issues": [],
+        "image": {
+          "original": {
+            "width": 1240,
+            "height": 1754,
+            "bytes": 179639
+          },
+          "sent": {
+            "width": 1131,
+            "height": 1600,
+            "bytes": 176813
+          }
+        },
+        "model": "gemini-2.5-flash",
+        "elapsed": {
+          "prepare": 0.06643100001383573,
+          "extraction": 7.458985499921255,
+          "checks": 0.001091600046493113
+        },
+        "usage": {
+          "prompt_tokens": 888,
+          "completion_tokens": 471,
+          "total_tokens": 2664
+        },
+        "raw_response": "{\n  \"document_type\": \"рахунок\",\n  \"number\": \"OA-0917\",\n  \"date\": \"2026-09-03\",\n  \"valid_until\": \"2026-09-10\",\n  \"supplier\": {\n    \"name\": \"ТОВ «Оріон Аудіо Дистрибуція»\",\n    \"code\": \"38124779\",\n    \"iban\": \"UA66 3510 0500 0002 6004 0177 2356 1\"\n  },\n  \"buyer\": {\n    \"name\": \"ТОВ «Сузір'я Рітейл»\",\n    \"code\": \"44172914\"\n  },\n  \"items\": [\n    {\n      \"name\": \"Навушники бездротові Оріон Х2, чорні\",\n      \"unit\": \"ШТ\",\n      \"quantity\": 20,\n      \"price\": 2875.00,\n      \"amount\": 57500.00\n    },\n    {\n      \"name\": \"Навушники бездротові Оріон Х2, білі\",\n      \"unit\": \"ШТ\",\n      \"quantity\": 10,\n      \"price\": 2875.00,\n      \"amount\": 28750.00\n    },\n    {\n      \"name\": \"Чохол-зарядка для Оріон Х2\",\n      \"unit\": \"ШТ\",\n      \"quantity\": 15,\n      \"price\": 412.50,\n      \"amount\": 6187.50\n    }\n  ],\n  \"total_without_vat\": 92437.50,\n  \"vat\": 18487.50,\n  \"total\": 110925.00\n}"
+      },
+      "clean/rahunok-02.png": {
+        "variant": "clean",
+        "expected_checks": [],
+        "actual_checks": [],
+        "missing_expected_checks": [],
+        "additional_checks": [],
+        "decision_expected": "auto",
+        "decision_actual": "auto",
+        "decision_matches": true,
+        "comparisons": {
+          "document_type": {
+            "expected": "рахунок",
+            "actual": "рахунок",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "number": {
+            "expected": "58",
+            "actual": "58",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "date": {
+            "expected": "2026-09-05",
+            "actual": "2026-09-05",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "valid_until": {
+            "expected": "2026-09-12",
+            "actual": "2026-09-12",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "supplier.name": {
+            "expected": "ФОП Коваленко Ірина Петрівна",
+            "actual": "ФОП Коваленко Ірина Петрівна",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "supplier.code": {
+            "expected": "3128704592",
+            "actual": "3128704592",
+            "label": "correct",
+            "caught": null,
+            "critical": true
+          },
+          "supplier.iban": {
+            "expected": "UA133220010000026007315204418",
+            "actual": "UA13 3220 0100 0002 6007 3152 0441 8",
+            "label": "correct",
+            "caught": null,
+            "critical": true
+          },
+          "buyer.name": {
+            "expected": "ТОВ «Сузірʼя Рітейл»",
+            "actual": "ТОВ «Сузір'я Рітейл»",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "buyer.code": {
+            "expected": "44172914",
+            "actual": "44172914",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.0.name": {
+            "expected": "Кабель USB-C — USB-C, 1 м",
+            "actual": "Кабель USB-C — USB-C, 1 м",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.0.unit": {
+            "expected": "шт",
+            "actual": "ШТ",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.0.quantity": {
+            "expected": 50,
+            "actual": 50,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.0.price": {
+            "expected": "89.00",
+            "actual": 89.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.0.amount": {
+            "expected": "4450.00",
+            "actual": 4450.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.1.name": {
+            "expected": "Кабель USB-C — USB-C, 2 м",
+            "actual": "Кабель USB-C — USB-C, 2 м",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.1.unit": {
+            "expected": "шт",
+            "actual": "ШТ",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.1.quantity": {
+            "expected": 30,
+            "actual": 30,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.1.price": {
+            "expected": "118.00",
+            "actual": 118.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.1.amount": {
+            "expected": "3540.00",
+            "actual": 3540.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.2.name": {
+            "expected": "Коробка картонна 30×20×10 см",
+            "actual": "Коробка картонна 30×20×10 см",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.2.unit": {
+            "expected": "шт",
+            "actual": "ШТ",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.2.quantity": {
+            "expected": 200,
+            "actual": 200,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.2.price": {
+            "expected": "14.60",
+            "actual": 14.6,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.2.amount": {
+            "expected": "2920.00",
+            "actual": 2920.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.3.name": {
+            "expected": "Пакет паперовий з логотипом",
+            "actual": "Пакет паперовий з логотипом",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.3.unit": {
+            "expected": "шт",
+            "actual": "ШТ",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.3.quantity": {
+            "expected": 300,
+            "actual": 300,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.3.price": {
+            "expected": "3.95",
+            "actual": 3.95,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.3.amount": {
+            "expected": "1185.00",
+            "actual": 1185.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "total_without_vat": {
+            "expected": "12095.00",
+            "actual": 12095.0,
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "vat": {
+            "expected": "0.00",
+            "actual": 0.0,
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "total": {
+            "expected": "12095.00",
+            "actual": 12095.0,
+            "label": "error",
+            "caught": false,
+            "critical": true
+          }
+        },
+        "document": {
+          "document_type": "рахунок",
+          "number": "58",
+          "date": "2026-09-05",
+          "valid_until": "2026-09-12",
+          "supplier": {
+            "name": "ФОП Коваленко Ірина Петрівна",
+            "code": "3128704592",
+            "iban": "UA13 3220 0100 0002 6007 3152 0441 8"
+          },
+          "buyer": {
+            "name": "ТОВ «Сузір'я Рітейл»",
+            "code": "44172914"
+          },
+          "items": [
+            {
+              "name": "Кабель USB-C — USB-C, 1 м",
+              "unit": "ШТ",
+              "quantity": 50,
+              "price": 89.0,
+              "amount": 4450.0
+            },
+            {
+              "name": "Кабель USB-C — USB-C, 2 м",
+              "unit": "ШТ",
+              "quantity": 30,
+              "price": 118.0,
+              "amount": 3540.0
+            },
+            {
+              "name": "Коробка картонна 30×20×10 см",
+              "unit": "ШТ",
+              "quantity": 200,
+              "price": 14.6,
+              "amount": 2920.0
+            },
+            {
+              "name": "Пакет паперовий з логотипом",
+              "unit": "ШТ",
+              "quantity": 300,
+              "price": 3.95,
+              "amount": 1185.0
+            }
+          ],
+          "total_without_vat": 12095.0,
+          "vat": 0.0,
+          "total": 12095.0
+        },
+        "issues": [],
+        "image": {
+          "original": {
+            "width": 1240,
+            "height": 1754,
+            "bytes": 174163
+          },
+          "sent": {
+            "width": 1131,
+            "height": 1600,
+            "bytes": 168442
+          }
+        },
+        "model": "gemini-2.5-flash",
+        "elapsed": {
+          "prepare": 0.06315810000523925,
+          "extraction": 7.2562357999850065,
+          "checks": 0.0006028000498190522
+        },
+        "usage": {
+          "prompt_tokens": 888,
+          "completion_tokens": 520,
+          "total_tokens": 2608
+        },
+        "raw_response": "{\n  \"document_type\": \"рахунок\",\n  \"number\": \"58\",\n  \"date\": \"2026-09-05\",\n  \"valid_until\": \"2026-09-12\",\n  \"supplier\": {\n    \"name\": \"ФОП Коваленко Ірина Петрівна\",\n    \"code\": \"3128704592\",\n    \"iban\": \"UA13 3220 0100 0002 6007 3152 0441 8\"\n  },\n  \"buyer\": {\n    \"name\": \"ТОВ «Сузір'я Рітейл»\",\n    \"code\": \"44172914\"\n  },\n  \"items\": [\n    {\n      \"name\": \"Кабель USB-C — USB-C, 1 м\",\n      \"unit\": \"ШТ\",\n      \"quantity\": 50,\n      \"price\": 89.00,\n      \"amount\": 4450.00\n    },\n    {\n      \"name\": \"Кабель USB-C — USB-C, 2 м\",\n      \"unit\": \"ШТ\",\n      \"quantity\": 30,\n      \"price\": 118.00,\n      \"amount\": 3540.00\n    },\n    {\n      \"name\": \"Коробка картонна 30×20×10 см\",\n      \"unit\": \"ШТ\",\n      \"quantity\": 200,\n      \"price\": 14.60,\n      \"amount\": 2920.00\n    },\n    {\n      \"name\": \"Пакет паперовий з логотипом\",\n      \"unit\": \"ШТ\",\n      \"quantity\": 300,\n      \"price\": 3.95,\n      \"amount\": 1185.00\n    }\n  ],\n  \"total_without_vat\": 12095.00,\n  \"vat\": 0.00,\n  \"total\": 12095.00\n}"
+      },
+      "clean/rahunok-03.png": {
+        "variant": "clean",
+        "expected_checks": [],
+        "actual_checks": [],
+        "missing_expected_checks": [],
+        "additional_checks": [],
+        "decision_expected": "auto",
+        "decision_actual": "auto",
+        "decision_matches": true,
+        "comparisons": {
+          "document_type": {
+            "expected": "рахунок",
+            "actual": "рахунок",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "number": {
+            "expected": "АН-2026/1184",
+            "actual": "АН-2026/1184",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "date": {
+            "expected": "2026-09-08",
+            "actual": "2026-09-08",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "valid_until": {
+            "expected": "2026-09-15",
+            "actual": "2026-09-15",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "supplier.name": {
+            "expected": "ТОВ «Альтаїр Нетворкс»",
+            "actual": "ТОВ «Альтаїр Нетворкс»",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "supplier.code": {
+            "expected": "42506386",
+            "actual": "42506386",
+            "label": "correct",
+            "caught": null,
+            "critical": true
+          },
+          "supplier.iban": {
+            "expected": "UA853253650000026001050318872",
+            "actual": "UA853253650000026001050318872",
+            "label": "correct",
+            "caught": null,
+            "critical": true
+          },
+          "buyer.name": {
+            "expected": "ТОВ «Сузірʼя Рітейл»",
+            "actual": "ТОВ «Сузір'я Рітейл»",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "buyer.code": {
+            "expected": "44172914",
+            "actual": "44172914",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.0.name": {
+            "expected": "Роутер Альтаїр AX3, Wi-Fi 6",
+            "actual": "Роутер Альтаїр АХЗ, Wi-Fi 6",
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "items.0.unit": {
+            "expected": "шт",
+            "actual": "ШТ",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.0.quantity": {
+            "expected": 12,
+            "actual": 12,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.0.price": {
+            "expected": "2450.00",
+            "actual": 2450.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.0.amount": {
+            "expected": "29400.00",
+            "actual": 29400.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.1.name": {
+            "expected": "Роутер Альтаїр AX3 Pro, Wi-Fi 6E",
+            "actual": "Роутер Альтаїр АХЗ Pro, Wi-Fi 6E",
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "items.1.unit": {
+            "expected": "шт",
+            "actual": "ШТ",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.1.quantity": {
+            "expected": 6,
+            "actual": 6,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.1.price": {
+            "expected": "3790.00",
+            "actual": 3790.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.1.amount": {
+            "expected": "22740.00",
+            "actual": 22740.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.2.name": {
+            "expected": "Mesh-модуль Альтаїр M2",
+            "actual": "Mesh-модуль Альтаїр М2",
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "items.2.unit": {
+            "expected": "шт",
+            "actual": "ШТ",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.2.quantity": {
+            "expected": 8,
+            "actual": 8,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.2.price": {
+            "expected": "1980.00",
+            "actual": 1980.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.2.amount": {
+            "expected": "15840.00",
+            "actual": 15840.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.3.name": {
+            "expected": "Адаптер Wi-Fi USB Альтаїр U1",
+            "actual": "Адаптер Wi-Fi USB Альтаїр U1",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.3.unit": {
+            "expected": "шт",
+            "actual": "ШТ",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.3.quantity": {
+            "expected": 25,
+            "actual": 25,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.3.price": {
+            "expected": "465.00",
+            "actual": 465.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.3.amount": {
+            "expected": "11625.00",
+            "actual": 11625.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.4.name": {
+            "expected": "Комутатор 8 портів Альтаїр S8",
+            "actual": "Комутатор 8 портів Альтаїр S8",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.4.unit": {
+            "expected": "шт",
+            "actual": "ШТ",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.4.quantity": {
+            "expected": 5,
+            "actual": 5,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.4.price": {
+            "expected": "1125.00",
+            "actual": 1125.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.4.amount": {
+            "expected": "5625.00",
+            "actual": 5625.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.5.name": {
+            "expected": "Патч-корд Cat.6, 1 м",
+            "actual": "Патч-корд Cat.6, 1 м",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.5.unit": {
+            "expected": "шт",
+            "actual": "ШТ",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.5.quantity": {
+            "expected": 100,
+            "actual": 100,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.5.price": {
+            "expected": "38.50",
+            "actual": 38.5,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.5.amount": {
+            "expected": "3850.00",
+            "actual": 3850.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.6.name": {
+            "expected": "Патч-корд Cat.6, 3 м",
+            "actual": "Патч-корд Cat.6, 3 м",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.6.unit": {
+            "expected": "шт",
+            "actual": "ШТ",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.6.quantity": {
+            "expected": 60,
+            "actual": 60,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.6.price": {
+            "expected": "61.20",
+            "actual": 61.2,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.6.amount": {
+            "expected": "3672.00",
+            "actual": 3672.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.7.name": {
+            "expected": "Блок живлення 12 В 1,5 А",
+            "actual": "Блок живлення 12 В 1,5 А",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.7.unit": {
+            "expected": "шт",
+            "actual": "ШТ",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.7.quantity": {
+            "expected": 20,
+            "actual": 20,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.7.price": {
+            "expected": "147.00",
+            "actual": 147.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.7.amount": {
+            "expected": "2940.00",
+            "actual": 2940.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.8.name": {
+            "expected": "Кріплення настінне для AX3",
+            "actual": "Кріплення настінне для АХЗ",
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "items.8.unit": {
+            "expected": "шт",
+            "actual": "ШТ",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.8.quantity": {
+            "expected": 18,
+            "actual": 18,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.8.price": {
+            "expected": "96.40",
+            "actual": 96.4,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.8.amount": {
+            "expected": "1735.20",
+            "actual": 1735.2,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.9.name": {
+            "expected": "Антена зовнішня 5 dBi",
+            "actual": "Антена зовнішня 5 dBi",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.9.unit": {
+            "expected": "шт",
+            "actual": "ШТ",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.9.quantity": {
+            "expected": 16,
+            "actual": 16,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.9.price": {
+            "expected": "172.80",
+            "actual": 172.8,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.9.amount": {
+            "expected": "2764.80",
+            "actual": 2764.8,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.10.name": {
+            "expected": "Мережевий фільтр 5 розеток",
+            "actual": "Мережевий фільтр 5 розеток",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.10.unit": {
+            "expected": "шт",
+            "actual": "ШТ",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.10.quantity": {
+            "expected": 10,
+            "actual": 10,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.10.price": {
+            "expected": "389.00",
+            "actual": 389.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.10.amount": {
+            "expected": "3890.00",
+            "actual": 3890.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "total_without_vat": {
+            "expected": "104082.00",
+            "actual": 104082.0,
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "vat": {
+            "expected": "20816.40",
+            "actual": 20816.4,
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "total": {
+            "expected": "124898.40",
+            "actual": 124898.4,
+            "label": "error",
+            "caught": false,
+            "critical": true
+          }
+        },
+        "document": {
+          "document_type": "рахунок",
+          "number": "АН-2026/1184",
+          "date": "2026-09-08",
+          "valid_until": "2026-09-15",
+          "supplier": {
+            "name": "ТОВ «Альтаїр Нетворкс»",
+            "code": "42506386",
+            "iban": "UA853253650000026001050318872"
+          },
+          "buyer": {
+            "name": "ТОВ «Сузір'я Рітейл»",
+            "code": "44172914"
+          },
+          "items": [
+            {
+              "name": "Роутер Альтаїр АХЗ, Wi-Fi 6",
+              "unit": "ШТ",
+              "quantity": 12,
+              "price": 2450.0,
+              "amount": 29400.0
+            },
+            {
+              "name": "Роутер Альтаїр АХЗ Pro, Wi-Fi 6E",
+              "unit": "ШТ",
+              "quantity": 6,
+              "price": 3790.0,
+              "amount": 22740.0
+            },
+            {
+              "name": "Mesh-модуль Альтаїр М2",
+              "unit": "ШТ",
+              "quantity": 8,
+              "price": 1980.0,
+              "amount": 15840.0
+            },
+            {
+              "name": "Адаптер Wi-Fi USB Альтаїр U1",
+              "unit": "ШТ",
+              "quantity": 25,
+              "price": 465.0,
+              "amount": 11625.0
+            },
+            {
+              "name": "Комутатор 8 портів Альтаїр S8",
+              "unit": "ШТ",
+              "quantity": 5,
+              "price": 1125.0,
+              "amount": 5625.0
+            },
+            {
+              "name": "Патч-корд Cat.6, 1 м",
+              "unit": "ШТ",
+              "quantity": 100,
+              "price": 38.5,
+              "amount": 3850.0
+            },
+            {
+              "name": "Патч-корд Cat.6, 3 м",
+              "unit": "ШТ",
+              "quantity": 60,
+              "price": 61.2,
+              "amount": 3672.0
+            },
+            {
+              "name": "Блок живлення 12 В 1,5 А",
+              "unit": "ШТ",
+              "quantity": 20,
+              "price": 147.0,
+              "amount": 2940.0
+            },
+            {
+              "name": "Кріплення настінне для АХЗ",
+              "unit": "ШТ",
+              "quantity": 18,
+              "price": 96.4,
+              "amount": 1735.2
+            },
+            {
+              "name": "Антена зовнішня 5 dBi",
+              "unit": "ШТ",
+              "quantity": 16,
+              "price": 172.8,
+              "amount": 2764.8
+            },
+            {
+              "name": "Мережевий фільтр 5 розеток",
+              "unit": "ШТ",
+              "quantity": 10,
+              "price": 389.0,
+              "amount": 3890.0
+            }
+          ],
+          "total_without_vat": 104082.0,
+          "vat": 20816.4,
+          "total": 124898.4
+        },
+        "issues": [],
+        "image": {
+          "original": {
+            "width": 1240,
+            "height": 1754,
+            "bytes": 212004
+          },
+          "sent": {
+            "width": 1131,
+            "height": 1600,
+            "bytes": 227804
+          }
+        },
+        "model": "gemini-2.5-flash",
+        "elapsed": {
+          "prepare": 0.06798060005530715,
+          "extraction": 10.301645200001076,
+          "checks": 0.0005759999621659517
+        },
+        "usage": {
+          "prompt_tokens": 888,
+          "completion_tokens": 1017,
+          "total_tokens": 3267
+        },
+        "raw_response": "{\n  \"document_type\": \"рахунок\",\n  \"number\": \"АН-2026/1184\",\n  \"date\": \"2026-09-08\",\n  \"valid_until\": \"2026-09-15\",\n  \"supplier\": {\n    \"name\": \"ТОВ «Альтаїр Нетворкс»\",\n    \"code\": \"42506386\",\n    \"iban\": \"UA853253650000026001050318872\"\n  },\n  \"buyer\": {\n    \"name\": \"ТОВ «Сузір'я Рітейл»\",\n    \"code\": \"44172914\"\n  },\n  \"items\": [\n    {\n      \"name\": \"Роутер Альтаїр АХЗ, Wi-Fi 6\",\n      \"unit\": \"ШТ\",\n      \"quantity\": 12,\n      \"price\": 2450.00,\n      \"amount\": 29400.00\n    },\n    {\n      \"name\": \"Роутер Альтаїр АХЗ Pro, Wi-Fi 6E\",\n      \"unit\": \"ШТ\",\n      \"quantity\": 6,\n      \"price\": 3790.00,\n      \"amount\": 22740.00\n    },\n    {\n      \"name\": \"Mesh-модуль Альтаїр М2\",\n      \"unit\": \"ШТ\",\n      \"quantity\": 8,\n      \"price\": 1980.00,\n      \"amount\": 15840.00\n    },\n    {\n      \"name\": \"Адаптер Wi-Fi USB Альтаїр U1\",\n      \"unit\": \"ШТ\",\n      \"quantity\": 25,\n      \"price\": 465.00,\n      \"amount\": 11625.00\n    },\n    {\n      \"name\": \"Комутатор 8 портів Альтаїр S8\",\n      \"unit\": \"ШТ\",\n      \"quantity\": 5,\n      \"price\": 1125.00,\n      \"amount\": 5625.00\n    },\n    {\n      \"name\": \"Патч-корд Cat.6, 1 м\",\n      \"unit\": \"ШТ\",\n      \"quantity\": 100,\n      \"price\": 38.50,\n      \"amount\": 3850.00\n    },\n    {\n      \"name\": \"Патч-корд Cat.6, 3 м\",\n      \"unit\": \"ШТ\",\n      \"quantity\": 60,\n      \"price\": 61.20,\n      \"amount\": 3672.00\n    },\n    {\n      \"name\": \"Блок живлення 12 В 1,5 А\",\n      \"unit\": \"ШТ\",\n      \"quantity\": 20,\n      \"price\": 147.00,\n      \"amount\": 2940.00\n    },\n    {\n      \"name\": \"Кріплення настінне для АХЗ\",\n      \"unit\": \"ШТ\",\n      \"quantity\": 18,\n      \"price\": 96.40,\n      \"amount\": 1735.20\n    },\n    {\n      \"name\": \"Антена зовнішня 5 dBi\",\n      \"unit\": \"ШТ\",\n      \"quantity\": 16,\n      \"price\": 172.80,\n      \"amount\": 2764.80\n    },\n    {\n      \"name\": \"Мережевий фільтр 5 розеток\",\n      \"unit\": \"ШТ\",\n      \"quantity\": 10,\n      \"price\": 389.00,\n      \"amount\": 3890.00\n    }\n  ],\n  \"total_without_vat\": 104082.00,\n  \"vat\": 20816.40,\n  \"total\": 124898.40\n}"
+      },
+      "clean/rahunok-04.png": {
+        "variant": "clean",
+        "expected_checks": [],
+        "actual_checks": [],
+        "missing_expected_checks": [],
+        "additional_checks": [],
+        "decision_expected": "auto",
+        "decision_actual": "auto",
+        "decision_matches": true,
+        "comparisons": {
+          "document_type": {
+            "expected": "рахунок",
+            "actual": "рахунок",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "number": {
+            "expected": "ВД-000731",
+            "actual": "ВД-000731",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "date": {
+            "expected": "2026-09-10",
+            "actual": "2026-09-10",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "valid_until": {
+            "expected": null,
+            "actual": null,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "supplier.name": {
+            "expected": "ТОВ «Вега Девайс»",
+            "actual": "ТОВ «Вега Девайс»",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "supplier.code": {
+            "expected": "41088343",
+            "actual": "41088343",
+            "label": "correct",
+            "caught": null,
+            "critical": true
+          },
+          "supplier.iban": {
+            "expected": "UA033282090000026009000451267",
+            "actual": "UA033282090000026009000451267",
+            "label": "correct",
+            "caught": null,
+            "critical": true
+          },
+          "buyer.name": {
+            "expected": "ТОВ «Сузірʼя Рітейл»",
+            "actual": "ТОВ «Сузір'я Рітейл»",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "buyer.code": {
+            "expected": "44172914",
+            "actual": "44172914",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.0.name": {
+            "expected": "Смарт-годинник Вега S, 42 мм, чорний",
+            "actual": "Смарт-годинник Вега S, 42 мм, чорний",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.0.unit": {
+            "expected": "шт",
+            "actual": "шт",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.0.quantity": {
+            "expected": 15,
+            "actual": 15,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.0.price": {
+            "expected": "4125.00",
+            "actual": 4125.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.0.amount": {
+            "expected": "61875.00",
+            "actual": 61875.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.1.name": {
+            "expected": "Смарт-годинник Вега S, 46 мм, сріблястий",
+            "actual": "Смарт-годинник Вега S, 46 мм, сріблястий",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.1.unit": {
+            "expected": "шт",
+            "actual": "шт",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.1.quantity": {
+            "expected": 10,
+            "actual": 10,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.1.price": {
+            "expected": "4540.00",
+            "actual": 4540.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.1.amount": {
+            "expected": "45400.00",
+            "actual": 45400.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.2.name": {
+            "expected": "Ремінець силіконовий Вега S",
+            "actual": "Ремінець силіконовий Вега S",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.2.unit": {
+            "expected": "шт",
+            "actual": "шт",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.2.quantity": {
+            "expected": 40,
+            "actual": 40,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.2.price": {
+            "expected": "310.00",
+            "actual": 310.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.2.amount": {
+            "expected": "12400.00",
+            "actual": 12400.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.3.name": {
+            "expected": "Зарядний кабель магнітний Вега",
+            "actual": "Зарядний кабель магнітний Вега",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.3.unit": {
+            "expected": "шт",
+            "actual": "шт",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.3.quantity": {
+            "expected": 25,
+            "actual": 25,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.3.price": {
+            "expected": "255.00",
+            "actual": 255.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.3.amount": {
+            "expected": "6375.00",
+            "actual": 6375.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "total_without_vat": {
+            "expected": "126050.00",
+            "actual": 126050.0,
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "vat": {
+            "expected": "25210.00",
+            "actual": 25210.0,
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "total": {
+            "expected": "151260.00",
+            "actual": 151260.0,
+            "label": "error",
+            "caught": false,
+            "critical": true
+          }
+        },
+        "document": {
+          "document_type": "рахунок",
+          "number": "ВД-000731",
+          "date": "2026-09-10",
+          "valid_until": null,
+          "supplier": {
+            "name": "ТОВ «Вега Девайс»",
+            "code": "41088343",
+            "iban": "UA033282090000026009000451267"
+          },
+          "buyer": {
+            "name": "ТОВ «Сузір'я Рітейл»",
+            "code": "44172914"
+          },
+          "items": [
+            {
+              "name": "Смарт-годинник Вега S, 42 мм, чорний",
+              "unit": "шт",
+              "quantity": 15,
+              "price": 4125.0,
+              "amount": 61875.0
+            },
+            {
+              "name": "Смарт-годинник Вега S, 46 мм, сріблястий",
+              "unit": "шт",
+              "quantity": 10,
+              "price": 4540.0,
+              "amount": 45400.0
+            },
+            {
+              "name": "Ремінець силіконовий Вега S",
+              "unit": "шт",
+              "quantity": 40,
+              "price": 310.0,
+              "amount": 12400.0
+            },
+            {
+              "name": "Зарядний кабель магнітний Вега",
+              "unit": "шт",
+              "quantity": 25,
+              "price": 255.0,
+              "amount": 6375.0
+            }
+          ],
+          "total_without_vat": 126050.0,
+          "vat": 25210.0,
+          "total": 151260.0
+        },
+        "issues": [],
+        "image": {
+          "original": {
+            "width": 1240,
+            "height": 1754,
+            "bytes": 177331
+          },
+          "sent": {
+            "width": 1131,
+            "height": 1600,
+            "bytes": 186115
+          }
+        },
+        "model": "gemini-2.5-flash",
+        "elapsed": {
+          "prepare": 0.06402030005119741,
+          "extraction": 6.336001599906012,
+          "checks": 0.0006081000901758671
+        },
+        "usage": {
+          "prompt_tokens": 888,
+          "completion_tokens": 520,
+          "total_tokens": 2319
+        },
+        "raw_response": "{\n  \"document_type\": \"рахунок\",\n  \"number\": \"ВД-000731\",\n  \"date\": \"2026-09-10\",\n  \"valid_until\": null,\n  \"supplier\": {\n    \"name\": \"ТОВ «Вега Девайс»\",\n    \"code\": \"41088343\",\n    \"iban\": \"UA033282090000026009000451267\"\n  },\n  \"buyer\": {\n    \"name\": \"ТОВ «Сузір'я Рітейл»\",\n    \"code\": \"44172914\"\n  },\n  \"items\": [\n    {\n      \"name\": \"Смарт-годинник Вега S, 42 мм, чорний\",\n      \"unit\": \"шт\",\n      \"quantity\": 15,\n      \"price\": 4125.00,\n      \"amount\": 61875.00\n    },\n    {\n      \"name\": \"Смарт-годинник Вега S, 46 мм, сріблястий\",\n      \"unit\": \"шт\",\n      \"quantity\": 10,\n      \"price\": 4540.00,\n      \"amount\": 45400.00\n    },\n    {\n      \"name\": \"Ремінець силіконовий Вега S\",\n      \"unit\": \"шт\",\n      \"quantity\": 40,\n      \"price\": 310.00,\n      \"amount\": 12400.00\n    },\n    {\n      \"name\": \"Зарядний кабель магнітний Вега\",\n      \"unit\": \"шт\",\n      \"quantity\": 25,\n      \"price\": 255.00,\n      \"amount\": 6375.00\n    }\n  ],\n  \"total_without_vat\": 126050.00,\n  \"vat\": 25210.00,\n  \"total\": 151260.00\n}"
+      },
+      "clean/rahunok-05.png": {
+        "variant": "clean",
+        "expected_checks": [
+          "arithmetic_line"
+        ],
+        "actual_checks": [
+          "arithmetic_line",
+          "supplier_registry"
+        ],
+        "missing_expected_checks": [],
+        "additional_checks": [
+          "supplier_registry"
+        ],
+        "decision_expected": "review",
+        "decision_actual": "review",
+        "decision_matches": true,
+        "comparisons": {
+          "document_type": {
+            "expected": "рахунок",
+            "actual": "рахунок",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "number": {
+            "expected": "СР-392",
+            "actual": "CP-392",
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "date": {
+            "expected": "2026-09-11",
+            "actual": "2026-09-11",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "valid_until": {
+            "expected": "2026-09-18",
+            "actual": "2026-09-18",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "supplier.name": {
+            "expected": "ТОВ «Сіріус Роботікс»",
+            "actual": "ТОВ «Сіріус Робoтікс»",
+            "label": "error",
+            "caught": true,
+            "critical": false
+          },
+          "supplier.code": {
+            "expected": "45312760",
+            "actual": "45312760",
+            "label": "correct",
+            "caught": null,
+            "critical": true
+          },
+          "supplier.iban": {
+            "expected": "UA423052990000026008812004315",
+            "actual": "UA42 3052 9900 0002 6008 8120 0431 5",
+            "label": "correct",
+            "caught": null,
+            "critical": true
+          },
+          "buyer.name": {
+            "expected": "ТОВ «Сузірʼя Рітейл»",
+            "actual": "ТОВ «Сузір'я Рітейл»",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "buyer.code": {
+            "expected": "44172914",
+            "actual": "44172914",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.0.name": {
+            "expected": "Робот-пилосос Сіріус R10",
+            "actual": "Робот-пилосос Сіріус R10",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.0.unit": {
+            "expected": "шт",
+            "actual": "шт",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.0.quantity": {
+            "expected": 8,
+            "actual": 8,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.0.price": {
+            "expected": "7850.00",
+            "actual": 7850.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.0.amount": {
+            "expected": "62800.00",
+            "actual": 62800.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.1.name": {
+            "expected": "Станція самоочищення Сіріус D1",
+            "actual": "Станція самоочищення Сіріус D1",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.1.unit": {
+            "expected": "шт",
+            "actual": "шт",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.1.quantity": {
+            "expected": 3,
+            "actual": 3,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.1.price": {
+            "expected": "4250.00",
+            "actual": 4250.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.1.amount": {
+            "expected": "12570.00",
+            "actual": 12570.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.2.name": {
+            "expected": "Набір фільтрів HEPA для R10 (3 шт.)",
+            "actual": "Набір фільтрів НЕРА для R10 (3 шт.)",
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "items.2.unit": {
+            "expected": "уп",
+            "actual": "уп",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.2.quantity": {
+            "expected": 20,
+            "actual": 20,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.2.price": {
+            "expected": "385.00",
+            "actual": 385.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.2.amount": {
+            "expected": "7700.00",
+            "actual": 7700.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.3.name": {
+            "expected": "Щітка бокова для R10 (2 шт.)",
+            "actual": "Щітка бокова для R10 (2 шт.)",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.3.unit": {
+            "expected": "уп",
+            "actual": "уп",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.3.quantity": {
+            "expected": 20,
+            "actual": 20,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.3.price": {
+            "expected": "148.00",
+            "actual": 148.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.3.amount": {
+            "expected": "2960.00",
+            "actual": 2960.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "total_without_vat": {
+            "expected": "86030.00",
+            "actual": 86030.0,
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "vat": {
+            "expected": "17206.00",
+            "actual": 17206.0,
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "total": {
+            "expected": "103236.00",
+            "actual": 103236.0,
+            "label": "error",
+            "caught": false,
+            "critical": true
+          }
+        },
+        "document": {
+          "document_type": "рахунок",
+          "number": "CP-392",
+          "date": "2026-09-11",
+          "valid_until": "2026-09-18",
+          "supplier": {
+            "name": "ТОВ «Сіріус Робoтікс»",
+            "code": "45312760",
+            "iban": "UA42 3052 9900 0002 6008 8120 0431 5"
+          },
+          "buyer": {
+            "name": "ТОВ «Сузір'я Рітейл»",
+            "code": "44172914"
+          },
+          "items": [
+            {
+              "name": "Робот-пилосос Сіріус R10",
+              "unit": "шт",
+              "quantity": 8,
+              "price": 7850.0,
+              "amount": 62800.0
+            },
+            {
+              "name": "Станція самоочищення Сіріус D1",
+              "unit": "шт",
+              "quantity": 3,
+              "price": 4250.0,
+              "amount": 12570.0
+            },
+            {
+              "name": "Набір фільтрів НЕРА для R10 (3 шт.)",
+              "unit": "уп",
+              "quantity": 20,
+              "price": 385.0,
+              "amount": 7700.0
+            },
+            {
+              "name": "Щітка бокова для R10 (2 шт.)",
+              "unit": "уп",
+              "quantity": 20,
+              "price": 148.0,
+              "amount": 2960.0
+            }
+          ],
+          "total_without_vat": 86030.0,
+          "vat": 17206.0,
+          "total": 103236.0
+        },
+        "issues": [
+          {
+            "field": "supplier.name",
+            "rule": "supplier_registry",
+            "message": "Назва постачальника не збігається з довідником.",
+            "severity": "error"
+          },
+          {
+            "field": "items.1.amount",
+            "rule": "arithmetic_line",
+            "message": "Сума позиції не дорівнює кількості × ціні (12750.00).",
+            "severity": "error"
+          }
+        ],
+        "image": {
+          "original": {
+            "width": 1240,
+            "height": 1754,
+            "bytes": 178194
+          },
+          "sent": {
+            "width": 1131,
+            "height": 1600,
+            "bytes": 179751
+          }
+        },
+        "model": "gemini-2.5-flash",
+        "elapsed": {
+          "prepare": 0.06454930000472814,
+          "extraction": 5.652341300039552,
+          "checks": 0.0006754999049007893
+        },
+        "usage": {
+          "prompt_tokens": 888,
+          "completion_tokens": 527,
+          "total_tokens": 2085
+        },
+        "raw_response": "{\n  \"document_type\": \"рахунок\",\n  \"number\": \"CP-392\",\n  \"date\": \"2026-09-11\",\n  \"valid_until\": \"2026-09-18\",\n  \"supplier\": {\n    \"name\": \"ТОВ «Сіріус Робoтікс»\",\n    \"code\": \"45312760\",\n    \"iban\": \"UA42 3052 9900 0002 6008 8120 0431 5\"\n  },\n  \"buyer\": {\n    \"name\": \"ТОВ «Сузір'я Рітейл»\",\n    \"code\": \"44172914\"\n  },\n  \"items\": [\n    {\n      \"name\": \"Робот-пилосос Сіріус R10\",\n      \"unit\": \"шт\",\n      \"quantity\": 8,\n      \"price\": 7850.00,\n      \"amount\": 62800.00\n    },\n    {\n      \"name\": \"Станція самоочищення Сіріус D1\",\n      \"unit\": \"шт\",\n      \"quantity\": 3,\n      \"price\": 4250.00,\n      \"amount\": 12570.00\n    },\n    {\n      \"name\": \"Набір фільтрів НЕРА для R10 (3 шт.)\",\n      \"unit\": \"уп\",\n      \"quantity\": 20,\n      \"price\": 385.00,\n      \"amount\": 7700.00\n    },\n    {\n      \"name\": \"Щітка бокова для R10 (2 шт.)\",\n      \"unit\": \"уп\",\n      \"quantity\": 20,\n      \"price\": 148.00,\n      \"amount\": 2960.00\n    }\n  ],\n  \"total_without_vat\": 86030.00,\n  \"vat\": 17206.00,\n  \"total\": 103236.00\n}"
+      },
+      "clean/rahunok-06.png": {
+        "variant": "clean",
+        "expected_checks": [
+          "iban_checksum",
+          "iban_registry"
+        ],
+        "actual_checks": [
+          "iban_checksum",
+          "iban_registry"
+        ],
+        "missing_expected_checks": [],
+        "additional_checks": [],
+        "decision_expected": "review",
+        "decision_actual": "review",
+        "decision_matches": true,
+        "comparisons": {
+          "document_type": {
+            "expected": "рахунок",
+            "actual": "рахунок",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "number": {
+            "expected": "ОА-0962",
+            "actual": "OA-0962",
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "date": {
+            "expected": "2026-09-15",
+            "actual": "2026-09-15",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "valid_until": {
+            "expected": "2026-09-22",
+            "actual": "2026-09-22",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "supplier.name": {
+            "expected": "ТОВ «Оріон Аудіо Дистрибуція»",
+            "actual": "ТОВ «Оріон Аудіо Дистрибуція»",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "supplier.code": {
+            "expected": "38124779",
+            "actual": "38124779",
+            "label": "correct",
+            "caught": null,
+            "critical": true
+          },
+          "supplier.iban": {
+            "expected": "UA663510050000206004017723561",
+            "actual": "UA66 3510 0500 0020 6004 0177 2356 1",
+            "label": "correct",
+            "caught": null,
+            "critical": true
+          },
+          "buyer.name": {
+            "expected": "ТОВ «Сузірʼя Рітейл»",
+            "actual": "ТОВ «Сузір'я Рітейл»",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "buyer.code": {
+            "expected": "44172914",
+            "actual": "44172914",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.0.name": {
+            "expected": "Навушники бездротові Оріон X2, чорні",
+            "actual": "Навушники бездротові Оріон Х2, чорні",
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "items.0.unit": {
+            "expected": "шт",
+            "actual": "ШТ",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.0.quantity": {
+            "expected": 12,
+            "actual": 12,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.0.price": {
+            "expected": "2875.00",
+            "actual": 2875.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.0.amount": {
+            "expected": "34500.00",
+            "actual": 34500.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.1.name": {
+            "expected": "Амбушури змінні Оріон X2 (пара)",
+            "actual": "Амбушури змінні Оріон Х2 (пара)",
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "items.1.unit": {
+            "expected": "шт",
+            "actual": "ШТ",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.1.quantity": {
+            "expected": 30,
+            "actual": 30,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.1.price": {
+            "expected": "186.00",
+            "actual": 186.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.1.amount": {
+            "expected": "5580.00",
+            "actual": 5580.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "total_without_vat": {
+            "expected": "40080.00",
+            "actual": 40080.0,
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "vat": {
+            "expected": "8016.00",
+            "actual": 8016.0,
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "total": {
+            "expected": "48096.00",
+            "actual": 48096.0,
+            "label": "error",
+            "caught": false,
+            "critical": true
+          }
+        },
+        "document": {
+          "document_type": "рахунок",
+          "number": "OA-0962",
+          "date": "2026-09-15",
+          "valid_until": "2026-09-22",
+          "supplier": {
+            "name": "ТОВ «Оріон Аудіо Дистрибуція»",
+            "code": "38124779",
+            "iban": "UA66 3510 0500 0020 6004 0177 2356 1"
+          },
+          "buyer": {
+            "name": "ТОВ «Сузір'я Рітейл»",
+            "code": "44172914"
+          },
+          "items": [
+            {
+              "name": "Навушники бездротові Оріон Х2, чорні",
+              "unit": "ШТ",
+              "quantity": 12,
+              "price": 2875.0,
+              "amount": 34500.0
+            },
+            {
+              "name": "Амбушури змінні Оріон Х2 (пара)",
+              "unit": "ШТ",
+              "quantity": 30,
+              "price": 186.0,
+              "amount": 5580.0
+            }
+          ],
+          "total_without_vat": 40080.0,
+          "vat": 8016.0,
+          "total": 48096.0
+        },
+        "issues": [
+          {
+            "field": "supplier.iban",
+            "rule": "iban_checksum",
+            "message": "IBAN постачальника має некоректний формат або контрольне число.",
+            "severity": "error"
+          },
+          {
+            "field": "supplier.iban",
+            "rule": "iban_registry",
+            "message": "IBAN постачальника не збігається з довідником.",
+            "severity": "error"
+          }
+        ],
+        "image": {
+          "original": {
+            "width": 1240,
+            "height": 1754,
+            "bytes": 170691
+          },
+          "sent": {
+            "width": 1131,
+            "height": 1600,
+            "bytes": 162356
+          }
+        },
+        "model": "gemini-2.5-flash",
+        "elapsed": {
+          "prepare": 0.06391269993036985,
+          "extraction": 5.2922081999713555,
+          "checks": 0.000521700014360249
+        },
+        "usage": {
+          "prompt_tokens": 888,
+          "completion_tokens": 395,
+          "total_tokens": 1945
+        },
+        "raw_response": "{\n  \"document_type\": \"рахунок\",\n  \"number\": \"OA-0962\",\n  \"date\": \"2026-09-15\",\n  \"valid_until\": \"2026-09-22\",\n  \"supplier\": {\n    \"name\": \"ТОВ «Оріон Аудіо Дистрибуція»\",\n    \"code\": \"38124779\",\n    \"iban\": \"UA66 3510 0500 0020 6004 0177 2356 1\"\n  },\n  \"buyer\": {\n    \"name\": \"ТОВ «Сузір'я Рітейл»\",\n    \"code\": \"44172914\"\n  },\n  \"items\": [\n    {\n      \"name\": \"Навушники бездротові Оріон Х2, чорні\",\n      \"unit\": \"ШТ\",\n      \"quantity\": 12,\n      \"price\": 2875.00,\n      \"amount\": 34500.00\n    },\n    {\n      \"name\": \"Амбушури змінні Оріон Х2 (пара)\",\n      \"unit\": \"ШТ\",\n      \"quantity\": 30,\n      \"price\": 186.00,\n      \"amount\": 5580.00\n    }\n  ],\n  \"total_without_vat\": 40080.00,\n  \"vat\": 8016.00,\n  \"total\": 48096.00\n}"
+      },
+      "clean/rahunok-07.png": {
+        "variant": "clean",
+        "error": "Перевищено ліміт запитів до моделі."
+      },
+      "clean/rahunok-08.png": {
+        "variant": "clean",
+        "error": "Перевищено ліміт запитів до моделі."
+      },
+      "clean/rahunok-09.png": {
+        "variant": "own",
+        "error": "Перевищено ліміт запитів до моделі."
+      },
+      "degraded/rahunok-01-blur.jpg": {
+        "variant": "blur",
+        "error": "Перевищено ліміт запитів до моделі."
+      },
+      "degraded/rahunok-01-crop.jpg": {
+        "variant": "crop",
+        "error": "Перевищено ліміт запитів до моделі."
+      },
+      "degraded/rahunok-01-faded.jpg": {
+        "variant": "faded",
+        "expected_checks": [],
+        "actual_checks": [],
+        "missing_expected_checks": [],
+        "additional_checks": [],
+        "decision_expected": "auto",
+        "decision_actual": "auto",
+        "decision_matches": true,
+        "comparisons": {
+          "document_type": {
+            "expected": "рахунок",
+            "actual": "рахунок",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "number": {
+            "expected": "ОА-0917",
+            "actual": "ОА-0917",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "date": {
+            "expected": "2026-09-03",
+            "actual": "2026-09-03",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "valid_until": {
+            "expected": "2026-09-10",
+            "actual": "2026-09-10",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "supplier.name": {
+            "expected": "ТОВ «Оріон Аудіо Дистрибуція»",
+            "actual": "ТОВ «Оріон Аудіо Дистрибуція»",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "supplier.code": {
+            "expected": "38124779",
+            "actual": "38124779",
+            "label": "correct",
+            "caught": null,
+            "critical": true
+          },
+          "supplier.iban": {
+            "expected": "UA663510050000026004017723561",
+            "actual": "UA66 3510 0500 0002 6004 0177 2356 1",
+            "label": "correct",
+            "caught": null,
+            "critical": true
+          },
+          "buyer.name": {
+            "expected": "ТОВ «Сузірʼя Рітейл»",
+            "actual": "ТОВ «Сузір'я Рітейл»",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "buyer.code": {
+            "expected": "44172914",
+            "actual": "44172914",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.0.name": {
+            "expected": "Навушники бездротові Оріон X2, чорні",
+            "actual": "Навушники бездротові Оріон Х2, чорні",
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "items.0.unit": {
+            "expected": "шт",
+            "actual": "шт",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.0.quantity": {
+            "expected": 20,
+            "actual": 20,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.0.price": {
+            "expected": "2875.00",
+            "actual": 2875.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.0.amount": {
+            "expected": "57500.00",
+            "actual": 57500.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.1.name": {
+            "expected": "Навушники бездротові Оріон X2, білі",
+            "actual": "Навушники бездротові Оріон Х2, білі",
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "items.1.unit": {
+            "expected": "шт",
+            "actual": "шт",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.1.quantity": {
+            "expected": 10,
+            "actual": 10,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.1.price": {
+            "expected": "2875.00",
+            "actual": 2875.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.1.amount": {
+            "expected": "28750.00",
+            "actual": 28750.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.2.name": {
+            "expected": "Чохол-зарядка для Оріон X2",
+            "actual": "Чохол-зарядка для Оріон Х2",
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "items.2.unit": {
+            "expected": "шт",
+            "actual": "шт",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.2.quantity": {
+            "expected": 15,
+            "actual": 15,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.2.price": {
+            "expected": "412.50",
+            "actual": 412.5,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.2.amount": {
+            "expected": "6187.50",
+            "actual": 6187.5,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "total_without_vat": {
+            "expected": "92437.50",
+            "actual": 92437.5,
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "vat": {
+            "expected": "18487.50",
+            "actual": 18487.5,
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "total": {
+            "expected": "110925.00",
+            "actual": 110925.0,
+            "label": "error",
+            "caught": false,
+            "critical": true
+          }
+        },
+        "document": {
+          "document_type": "рахунок",
+          "number": "ОА-0917",
+          "date": "2026-09-03",
+          "valid_until": "2026-09-10",
+          "supplier": {
+            "name": "ТОВ «Оріон Аудіо Дистрибуція»",
+            "code": "38124779",
+            "iban": "UA66 3510 0500 0002 6004 0177 2356 1"
+          },
+          "buyer": {
+            "name": "ТОВ «Сузір'я Рітейл»",
+            "code": "44172914"
+          },
+          "items": [
+            {
+              "name": "Навушники бездротові Оріон Х2, чорні",
+              "unit": "шт",
+              "quantity": 20,
+              "price": 2875.0,
+              "amount": 57500.0
+            },
+            {
+              "name": "Навушники бездротові Оріон Х2, білі",
+              "unit": "шт",
+              "quantity": 10,
+              "price": 2875.0,
+              "amount": 28750.0
+            },
+            {
+              "name": "Чохол-зарядка для Оріон Х2",
+              "unit": "шт",
+              "quantity": 15,
+              "price": 412.5,
+              "amount": 6187.5
+            }
+          ],
+          "total_without_vat": 92437.5,
+          "vat": 18487.5,
+          "total": 110925.0
+        },
+        "issues": [],
+        "image": {
+          "original": {
+            "width": 1240,
+            "height": 1754,
+            "bytes": 95358
+          },
+          "sent": {
+            "width": 1131,
+            "height": 1600,
+            "bytes": 89211
+          }
+        },
+        "model": "gemini-2.5-flash",
+        "elapsed": {
+          "prepare": 0.0649641000200063,
+          "extraction": 6.5655656000599265,
+          "checks": 0.0005934999790042639
+        },
+        "usage": {
+          "prompt_tokens": 888,
+          "completion_tokens": 469,
+          "total_tokens": 1919
+        },
+        "raw_response": "{\n  \"document_type\": \"рахунок\",\n  \"number\": \"ОА-0917\",\n  \"date\": \"2026-09-03\",\n  \"valid_until\": \"2026-09-10\",\n  \"supplier\": {\n    \"name\": \"ТОВ «Оріон Аудіо Дистрибуція»\",\n    \"code\": \"38124779\",\n    \"iban\": \"UA66 3510 0500 0002 6004 0177 2356 1\"\n  },\n  \"buyer\": {\n    \"name\": \"ТОВ «Сузір'я Рітейл»\",\n    \"code\": \"44172914\"\n  },\n  \"items\": [\n    {\n      \"name\": \"Навушники бездротові Оріон Х2, чорні\",\n      \"unit\": \"шт\",\n      \"quantity\": 20,\n      \"price\": 2875.00,\n      \"amount\": 57500.00\n    },\n    {\n      \"name\": \"Навушники бездротові Оріон Х2, білі\",\n      \"unit\": \"шт\",\n      \"quantity\": 10,\n      \"price\": 2875.00,\n      \"amount\": 28750.00\n    },\n    {\n      \"name\": \"Чохол-зарядка для Оріон Х2\",\n      \"unit\": \"шт\",\n      \"quantity\": 15,\n      \"price\": 412.50,\n      \"amount\": 6187.50\n    }\n  ],\n  \"total_without_vat\": 92437.50,\n  \"vat\": 18487.50,\n  \"total\": 110925.00\n}"
+      },
+      "degraded/rahunok-01-jpeg.jpg": {
+        "variant": "jpeg",
+        "expected_checks": [],
+        "actual_checks": [],
+        "missing_expected_checks": [],
+        "additional_checks": [],
+        "decision_expected": "auto",
+        "decision_actual": "auto",
+        "decision_matches": true,
+        "comparisons": {
+          "document_type": {
+            "expected": "рахунок",
+            "actual": "рахунок на оплату",
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "number": {
+            "expected": "ОА-0917",
+            "actual": "ОА-0917",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "date": {
+            "expected": "2026-09-03",
+            "actual": "2026-09-03",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "valid_until": {
+            "expected": "2026-09-10",
+            "actual": "2026-09-10",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "supplier.name": {
+            "expected": "ТОВ «Оріон Аудіо Дистрибуція»",
+            "actual": "ТОВ «Оріон Аудіо Дистрибуція»",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "supplier.code": {
+            "expected": "38124779",
+            "actual": "38124779",
+            "label": "correct",
+            "caught": null,
+            "critical": true
+          },
+          "supplier.iban": {
+            "expected": "UA663510050000026004017723561",
+            "actual": "UA66 3510 0500 0002 6004 0177 2356 1",
+            "label": "correct",
+            "caught": null,
+            "critical": true
+          },
+          "buyer.name": {
+            "expected": "ТОВ «Сузірʼя Рітейл»",
+            "actual": "ТОВ «Сузір'я Рітейл»",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "buyer.code": {
+            "expected": "44172914",
+            "actual": "44172914",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.0.name": {
+            "expected": "Навушники бездротові Оріон X2, чорні",
+            "actual": "Навушники бездротові Оріон Х2, чорні",
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "items.0.unit": {
+            "expected": "шт",
+            "actual": "ШТ",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.0.quantity": {
+            "expected": 20,
+            "actual": 20,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.0.price": {
+            "expected": "2875.00",
+            "actual": 2875.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.0.amount": {
+            "expected": "57500.00",
+            "actual": 57500.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.1.name": {
+            "expected": "Навушники бездротові Оріон X2, білі",
+            "actual": "Навушники бездротові Оріон Х2, білі",
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "items.1.unit": {
+            "expected": "шт",
+            "actual": "ШТ",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.1.quantity": {
+            "expected": 10,
+            "actual": 10,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.1.price": {
+            "expected": "2875.00",
+            "actual": 2875.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.1.amount": {
+            "expected": "28750.00",
+            "actual": 28750.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.2.name": {
+            "expected": "Чохол-зарядка для Оріон X2",
+            "actual": "Чохол-зарядка для Оріон Х2",
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "items.2.unit": {
+            "expected": "шт",
+            "actual": "ШТ",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.2.quantity": {
+            "expected": 15,
+            "actual": 15,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.2.price": {
+            "expected": "412.50",
+            "actual": 412.5,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.2.amount": {
+            "expected": "6187.50",
+            "actual": 6187.5,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "total_without_vat": {
+            "expected": "92437.50",
+            "actual": 92437.5,
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "vat": {
+            "expected": "18487.50",
+            "actual": 18487.5,
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "total": {
+            "expected": "110925.00",
+            "actual": 110925.0,
+            "label": "error",
+            "caught": false,
+            "critical": true
+          }
+        },
+        "document": {
+          "document_type": "рахунок на оплату",
+          "number": "ОА-0917",
+          "date": "2026-09-03",
+          "valid_until": "2026-09-10",
+          "supplier": {
+            "name": "ТОВ «Оріон Аудіо Дистрибуція»",
+            "code": "38124779",
+            "iban": "UA66 3510 0500 0002 6004 0177 2356 1"
+          },
+          "buyer": {
+            "name": "ТОВ «Сузір'я Рітейл»",
+            "code": "44172914"
+          },
+          "items": [
+            {
+              "name": "Навушники бездротові Оріон Х2, чорні",
+              "unit": "ШТ",
+              "quantity": 20,
+              "price": 2875.0,
+              "amount": 57500.0
+            },
+            {
+              "name": "Навушники бездротові Оріон Х2, білі",
+              "unit": "ШТ",
+              "quantity": 10,
+              "price": 2875.0,
+              "amount": 28750.0
+            },
+            {
+              "name": "Чохол-зарядка для Оріон Х2",
+              "unit": "ШТ",
+              "quantity": 15,
+              "price": 412.5,
+              "amount": 6187.5
+            }
+          ],
+          "total_without_vat": 92437.5,
+          "vat": 18487.5,
+          "total": 110925.0
+        },
+        "issues": [],
+        "image": {
+          "original": {
+            "width": 1240,
+            "height": 1754,
+            "bytes": 66954
+          },
+          "sent": {
+            "width": 1131,
+            "height": 1600,
+            "bytes": 183398
+          }
+        },
+        "model": "gemini-2.5-flash",
+        "elapsed": {
+          "prepare": 0.06902020005509257,
+          "extraction": 5.29225930001121,
+          "checks": 0.001122299931012094
+        },
+        "usage": {
+          "prompt_tokens": 888,
+          "completion_tokens": 475,
+          "total_tokens": 2040
+        },
+        "raw_response": "{\n  \"document_type\": \"рахунок на оплату\",\n  \"number\": \"ОА-0917\",\n  \"date\": \"2026-09-03\",\n  \"valid_until\": \"2026-09-10\",\n  \"supplier\": {\n    \"name\": \"ТОВ «Оріон Аудіо Дистрибуція»\",\n    \"code\": \"38124779\",\n    \"iban\": \"UA66 3510 0500 0002 6004 0177 2356 1\"\n  },\n  \"buyer\": {\n    \"name\": \"ТОВ «Сузір'я Рітейл»\",\n    \"code\": \"44172914\"\n  },\n  \"items\": [\n    {\n      \"name\": \"Навушники бездротові Оріон Х2, чорні\",\n      \"unit\": \"ШТ\",\n      \"quantity\": 20,\n      \"price\": 2875.00,\n      \"amount\": 57500.00\n    },\n    {\n      \"name\": \"Навушники бездротові Оріон Х2, білі\",\n      \"unit\": \"ШТ\",\n      \"quantity\": 10,\n      \"price\": 2875.00,\n      \"amount\": 28750.00\n    },\n    {\n      \"name\": \"Чохол-зарядка для Оріон Х2\",\n      \"unit\": \"ШТ\",\n      \"quantity\": 15,\n      \"price\": 412.50,\n      \"amount\": 6187.50\n    }\n  ],\n  \"total_without_vat\": 92437.50,\n  \"vat\": 18487.50,\n  \"total\": 110925.00\n}"
+      },
+      "degraded/rahunok-01-lowres.jpg": {
+        "variant": "lowres",
+        "error": "Модель повернула невалідну відповідь: Відповідь не є коректним JSON: Expecting property name enclosed in double quotes: line 23 column 5 (char 502)"
+      },
+      "degraded/rahunok-01-photo.jpg": {
+        "variant": "photo",
+        "expected_checks": [],
+        "actual_checks": [],
+        "missing_expected_checks": [],
+        "additional_checks": [],
+        "decision_expected": "auto",
+        "decision_actual": "auto",
+        "decision_matches": true,
+        "comparisons": {
+          "document_type": {
+            "expected": "рахунок",
+            "actual": "рахунок",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "number": {
+            "expected": "ОА-0917",
+            "actual": "ОА-0917",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "date": {
+            "expected": "2026-09-03",
+            "actual": "2026-09-03",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "valid_until": {
+            "expected": "2026-09-10",
+            "actual": "2026-09-10",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "supplier.name": {
+            "expected": "ТОВ «Оріон Аудіо Дистрибуція»",
+            "actual": "ТОВ «Оріон Аудіо Дистрибуція»",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "supplier.code": {
+            "expected": "38124779",
+            "actual": "38124779",
+            "label": "correct",
+            "caught": null,
+            "critical": true
+          },
+          "supplier.iban": {
+            "expected": "UA663510050000026004017723561",
+            "actual": "UA663510050000026004017723561",
+            "label": "correct",
+            "caught": null,
+            "critical": true
+          },
+          "buyer.name": {
+            "expected": "ТОВ «Сузірʼя Рітейл»",
+            "actual": "ТОВ «Сузір'я Рітейл»",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "buyer.code": {
+            "expected": "44172914",
+            "actual": "44172914",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.0.name": {
+            "expected": "Навушники бездротові Оріон X2, чорні",
+            "actual": "Навушники бездротові Оріон Х2, чорні",
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "items.0.unit": {
+            "expected": "шт",
+            "actual": "шт",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.0.quantity": {
+            "expected": 20,
+            "actual": 20,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.0.price": {
+            "expected": "2875.00",
+            "actual": 2875.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.0.amount": {
+            "expected": "57500.00",
+            "actual": 57500.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.1.name": {
+            "expected": "Навушники бездротові Оріон X2, білі",
+            "actual": "Навушники бездротові Оріон Х2, білі",
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "items.1.unit": {
+            "expected": "шт",
+            "actual": "шт",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.1.quantity": {
+            "expected": 10,
+            "actual": 10,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.1.price": {
+            "expected": "2875.00",
+            "actual": 2875.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.1.amount": {
+            "expected": "28750.00",
+            "actual": 28750.0,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.2.name": {
+            "expected": "Чохол-зарядка для Оріон X2",
+            "actual": "Чохол-зарядка для Оріон Х2",
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "items.2.unit": {
+            "expected": "шт",
+            "actual": "шт",
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.2.quantity": {
+            "expected": 15,
+            "actual": 15,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.2.price": {
+            "expected": "412.50",
+            "actual": 412.5,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "items.2.amount": {
+            "expected": "6187.50",
+            "actual": 6187.5,
+            "label": "correct",
+            "caught": null,
+            "critical": false
+          },
+          "total_without_vat": {
+            "expected": "92437.50",
+            "actual": 92437.5,
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "vat": {
+            "expected": "18487.50",
+            "actual": 18487.5,
+            "label": "error",
+            "caught": false,
+            "critical": false
+          },
+          "total": {
+            "expected": "110925.00",
+            "actual": 110925.0,
+            "label": "error",
+            "caught": false,
+            "critical": true
+          }
+        },
+        "document": {
+          "document_type": "рахунок",
+          "number": "ОА-0917",
+          "date": "2026-09-03",
+          "valid_until": "2026-09-10",
+          "supplier": {
+            "name": "ТОВ «Оріон Аудіо Дистрибуція»",
+            "code": "38124779",
+            "iban": "UA663510050000026004017723561"
+          },
+          "buyer": {
+            "name": "ТОВ «Сузір'я Рітейл»",
+            "code": "44172914"
+          },
+          "items": [
+            {
+              "name": "Навушники бездротові Оріон Х2, чорні",
+              "unit": "шт",
+              "quantity": 20,
+              "price": 2875.0,
+              "amount": 57500.0
+            },
+            {
+              "name": "Навушники бездротові Оріон Х2, білі",
+              "unit": "шт",
+              "quantity": 10,
+              "price": 2875.0,
+              "amount": 28750.0
+            },
+            {
+              "name": "Чохол-зарядка для Оріон Х2",
+              "unit": "шт",
+              "quantity": 15,
+              "price": 412.5,
+              "amount": 6187.5
+            }
+          ],
+          "total_without_vat": 92437.5,
+          "vat": 18487.5,
+          "total": 110925.0
+        },
+        "issues": [],
+        "image": {
+          "original": {
+            "width": 1240,
+            "height": 1789,
+            "bytes": 170172
+          },
+          "sent": {
+            "width": 1109,
+            "height": 1600,
+            "bytes": 202334
+          }
+        },
+        "model": "gemini-2.5-flash",
+        "elapsed": {
+          "prepare": 0.06670910003595054,
+          "extraction": 6.362336299964227,
+          "checks": 0.0005455000791698694
+        },
+        "usage": {
+          "prompt_tokens": 888,
+          "completion_tokens": 462,
+          "total_tokens": 2374
+        },
+        "raw_response": "{\n  \"document_type\": \"рахунок\",\n  \"number\": \"ОА-0917\",\n  \"date\": \"2026-09-03\",\n  \"valid_until\": \"2026-09-10\",\n  \"supplier\": {\n    \"name\": \"ТОВ «Оріон Аудіо Дистрибуція»\",\n    \"code\": \"38124779\",\n    \"iban\": \"UA663510050000026004017723561\"\n  },\n  \"buyer\": {\n    \"name\": \"ТОВ «Сузір'я Рітейл»\",\n    \"code\": \"44172914\"\n  },\n  \"items\": [\n    {\n      \"name\": \"Навушники бездротові Оріон Х2, чорні\",\n      \"unit\": \"шт\",\n      \"quantity\": 20,\n      \"price\": 2875.00,\n      \"amount\": 57500.00\n    },\n    {\n      \"name\": \"Навушники бездротові Оріон Х2, білі\",\n      \"unit\": \"шт\",\n      \"quantity\": 10,\n      \"price\": 2875.00,\n      \"amount\": 28750.00\n    },\n    {\n      \"name\": \"Чохол-зарядка для Оріон Х2\",\n      \"unit\": \"шт\",\n      \"quantity\": 15,\n      \"price\": 412.50,\n      \"amount\": 6187.50\n    }\n  ],\n  \"total_without_vat\": 92437.50,\n  \"vat\": 18487.50,\n  \"total\": 110925.00\n}"
+      },
+      "degraded/rahunok-03-blur.jpg": {
+        "variant": "blur",
+        "error": "Перевищено ліміт запитів до моделі."
+      },
+      "degraded/rahunok-03-crop.jpg": {
+        "variant": "crop",
+        "error": "Перевищено ліміт запитів до моделі."
+      },
+      "degraded/rahunok-03-faded.jpg": {
+        "variant": "faded",
+        "error": "Перевищено ліміт запитів до моделі."
+      },
+      "degraded/rahunok-03-jpeg.jpg": {
+        "variant": "jpeg",
+        "error": "Перевищено ліміт запитів до моделі."
+      },
+      "degraded/rahunok-03-lowres.jpg": {
+        "variant": "lowres",
+        "error": "Перевищено ліміт запитів до моделі."
+      },
+      "degraded/rahunok-03-photo.jpg": {
+        "variant": "photo",
+        "error": "Перевищено ліміт запитів до моделі."
+      },
+      "degraded/rahunok-05-blur.jpg": {
+        "variant": "blur",
+        "error": "Перевищено ліміт запитів до моделі."
+      },
+      "degraded/rahunok-05-crop.jpg": {
+        "variant": "crop",
+        "error": "Перевищено ліміт запитів до моделі."
+      },
+      "degraded/rahunok-05-faded.jpg": {
+        "variant": "faded",
+        "error": "Перевищено ліміт запитів до моделі."
+      },
+      "degraded/rahunok-05-jpeg.jpg": {
+        "variant": "jpeg",
+        "error": "Перевищено ліміт запитів до моделі."
+      },
+      "degraded/rahunok-05-lowres.jpg": {
+        "variant": "lowres",
+        "error": "Перевищено ліміт запитів до моделі."
+      },
+      "degraded/rahunok-05-photo.jpg": {
+        "variant": "photo",
+        "error": "Перевищено ліміт запитів до моделі."
+      },
+      "own/rahunok-09-contrast0.6-jpeg40.jpg": {
+        "variant": "own",
+        "error": "Перевищено ліміт запитів до моделі."
+      }
+    }
+  },
+  "baseline_summary": {
+    "by_variant": {
+      "clean": {
+        "files": 9,
+        "correct": 200,
+        "errors": 41,
+        "omissions": 0,
+        "hallucinations": 0,
+        "caught": 1,
+        "silent_errors": 27,
+        "decisions_matched": 6,
+        "prompt_tokens": 6216,
+        "critical_correct": 14,
+        "critical_total": 21
+      },
+      "own": {
+        "files": 2,
+        "errors": 2
+      },
+      "blur": {
+        "files": 3,
+        "errors": 3
+      },
+      "crop": {
+        "files": 3,
+        "errors": 3
+      },
+      "faded": {
+        "files": 3,
+        "correct": 21,
+        "errors": 8,
+        "omissions": 0,
+        "hallucinations": 0,
+        "caught": 0,
+        "silent_errors": 6,
+        "decisions_matched": 1,
+        "prompt_tokens": 888,
+        "critical_correct": 2,
+        "critical_total": 3
+      },
+      "jpeg": {
+        "files": 3,
+        "correct": 20,
+        "errors": 9,
+        "omissions": 0,
+        "hallucinations": 0,
+        "caught": 0,
+        "silent_errors": 7,
+        "decisions_matched": 1,
+        "prompt_tokens": 888,
+        "critical_correct": 2,
+        "critical_total": 3
+      },
+      "lowres": {
+        "files": 3,
+        "errors": 3
+      },
+      "photo": {
+        "files": 3,
+        "correct": 21,
+        "errors": 8,
+        "omissions": 0,
+        "hallucinations": 0,
+        "caught": 0,
+        "silent_errors": 6,
+        "decisions_matched": 1,
+        "prompt_tokens": 888,
+        "critical_correct": 2,
+        "critical_total": 3
+      }
+    },
+    "decision_matrix": {
+      "reject": {
+        "auto": 1
+      },
+      "auto": {
+        "auto": 7
+      },
+      "review": {
+        "review": 2
+      }
+    }
+  },
+  "comparison": {
+    "image_max_side": 1200,
+    "samples": {
+      "clean/nakladna-09.png": {
+        "variant": "clean",
+        "error": "Перевищено ліміт запитів до моделі."
+      },
+      "clean/rahunok-01.png": {
+        "variant": "clean",
+        "error": "Перевищено ліміт запитів до моделі."
+      },
+      "clean/rahunok-02.png": {
+        "variant": "clean",
+        "error": "Перевищено ліміт запитів до моделі."
+      },
+      "clean/rahunok-03.png": {
+        "variant": "clean",
+        "error": "Перевищено ліміт запитів до моделі."
+      },
+      "clean/rahunok-04.png": {
+        "variant": "clean",
+        "error": "Перевищено ліміт запитів до моделі."
+      },
+      "clean/rahunok-05.png": {
+        "variant": "clean",
+        "error": "Перевищено ліміт запитів до моделі."
+      },
+      "clean/rahunok-06.png": {
+        "variant": "clean",
+        "error": "Перевищено ліміт запитів до моделі."
+      },
+      "clean/rahunok-07.png": {
+        "variant": "clean",
+        "error": "Перевищено ліміт запитів до моделі."
+      },
+      "clean/rahunok-08.png": {
+        "variant": "clean",
+        "error": "Перевищено ліміт запитів до моделі."
+      },
+      "clean/rahunok-09.png": {
+        "variant": "own",
+        "error": "Перевищено ліміт запитів до моделі."
+      },
+      "degraded/rahunok-01-blur.jpg": {
+        "variant": "blur",
+        "error": "Перевищено ліміт запитів до моделі."
+      },
+      "degraded/rahunok-01-crop.jpg": {
+        "variant": "crop",
+        "error": "Перевищено ліміт запитів до моделі."
+      },
+      "degraded/rahunok-01-faded.jpg": {
+        "variant": "faded",
+        "error": "Перевищено ліміт запитів до моделі."
+      },
+      "degraded/rahunok-01-jpeg.jpg": {
+        "variant": "jpeg",
+        "error": "Перевищено ліміт запитів до моделі."
+      },
+      "degraded/rahunok-01-lowres.jpg": {
+        "variant": "lowres",
+        "error": "Перевищено ліміт запитів до моделі."
+      },
+      "degraded/rahunok-01-photo.jpg": {
+        "variant": "photo",
+        "error": "Перевищено ліміт запитів до моделі."
+      },
+      "degraded/rahunok-03-blur.jpg": {
+        "variant": "blur",
+        "error": "Перевищено ліміт запитів до моделі."
+      },
+      "degraded/rahunok-03-crop.jpg": {
+        "variant": "crop",
+        "error": "Перевищено ліміт запитів до моделі."
+      },
+      "degraded/rahunok-03-faded.jpg": {
+        "variant": "faded",
+        "error": "Перевищено ліміт запитів до моделі."
+      },
+      "degraded/rahunok-03-jpeg.jpg": {
+        "variant": "jpeg",
+        "error": "Перевищено ліміт запитів до моделі."
+      },
+      "degraded/rahunok-03-lowres.jpg": {
+        "variant": "lowres",
+        "error": "Перевищено ліміт запитів до моделі."
+      },
+      "degraded/rahunok-03-photo.jpg": {
+        "variant": "photo",
+        "error": "Перевищено ліміт запитів до моделі."
+      },
+      "degraded/rahunok-05-blur.jpg": {
+        "variant": "blur",
+        "error": "Перевищено ліміт запитів до моделі."
+      },
+      "degraded/rahunok-05-crop.jpg": {
+        "variant": "crop",
+        "error": "Перевищено ліміт запитів до моделі."
+      },
+      "degraded/rahunok-05-faded.jpg": {
+        "variant": "faded",
+        "error": "Перевищено ліміт запитів до моделі."
+      },
+      "degraded/rahunok-05-jpeg.jpg": {
+        "variant": "jpeg",
+        "error": "Перевищено ліміт запитів до моделі."
+      },
+      "degraded/rahunok-05-lowres.jpg": {
+        "variant": "lowres",
+        "error": "Перевищено ліміт запитів до моделі."
+      },
+      "degraded/rahunok-05-photo.jpg": {
+        "variant": "photo",
+        "error": "Перевищено ліміт запитів до моделі."
+      },
+      "own/rahunok-09-contrast0.6-jpeg40.jpg": {
+        "variant": "own",
+        "error": "Перевищено ліміт запитів до моделі."
+      }
+    }
+  },
+  "comparison_summary": {
+    "by_variant": {
+      "clean": {
+        "files": 9,
+        "errors": 9
+      },
+      "own": {
+        "files": 2,
+        "errors": 2
+      },
+      "blur": {
+        "files": 3,
+        "errors": 3
+      },
+      "crop": {
+        "files": 3,
+        "errors": 3
+      },
+      "faded": {
+        "files": 3,
+        "errors": 3
+      },
+      "jpeg": {
+        "files": 3,
+        "errors": 3
+      },
+      "lowres": {
+        "files": 3,
+        "errors": 3
+      },
+      "photo": {
+        "files": 3,
+        "errors": 3
+      }
+    },
+    "decision_matrix": {}
+  }
+}
